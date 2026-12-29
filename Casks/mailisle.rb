@@ -1,6 +1,6 @@
 cask "mailisle" do
-  version "1.0.4"
-  sha256 "4e945d04bd80ad1512721d9d283a36470c95e011474e1cca3840b972e7a0b5e6"
+  version "1.0.5"
+  sha256 "b382b4d5214024e4ca60d9af17b1dc0a7ae317e7dc5c442bdd3a456da36c6529"
 
   url "https://github.com/answerwisedev/MailIsle/releases/download/v#{version}/mailisle-macos.zip"
   name "MailIsle"
